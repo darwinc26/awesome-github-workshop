@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 Hello World! 
 
+=======
+
+Hello again
+>>>>>>> feature
